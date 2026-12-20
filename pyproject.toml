@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tamil-text-utils"
+version = "0.1.0"
+description = "Helpers for Tamil text in Python: detection, letter counting, word extraction, digits, slugify, frequency"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Geetha K S" }]
+requires-python = ">=3.8"
+keywords = ["tamil", "unicode", "text-processing", "slugify", "nlp", "india"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Tamil",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://github.com/Geetz-Tech/tamil-text-utils"
+
+[tool.setuptools]
+py-modules = ["tamil_text_utils"]
